@@ -21,4 +21,6 @@
   * `find . -type d -name ".git" -prune -o -type f -a \( -name "file*.h" -o -name "file*.c" \) -print`
   * `find . -type d -name ".git" -prune -o -type f -a -name "*.h" -exec wc {} \+`
   * `find . -name "*.rs" | xargs wc | sort -n | awk '$1 >= 1000 && $2 != "total" { sum += $1 } END { print sum }'`
-	* find . -maxdepth 1 -type f ! -name "*test.go" -exec wc -l {} +
+	+ find . -maxdepth 1 -type f ! -name "*test.go" -exec wc -l {} +
+- gitオプション
+  * git log --reverse --oneline --all
