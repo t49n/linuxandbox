@@ -1,7 +1,22 @@
 # linuxandbox
 
 AWSのサービスに対応するLinuxの技術を、podmanのコンテナ1つで学ぶための環境です。
-学習項目の一覧は [docs/aws_to_linux.md](docs/aws_to_linux.md) にあります。
+
+## 学習項目一覧
+
+- EC2 → `ssh`, `bash`, `systemd`, `sshd`
+- EBS → `lsblk`, `fdisk`, `mkfs.ext4`, `mount`, `fstab`
+- S3 → `rsync`, `scp`, `rclone`, `minio`
+- VPC → `ip`, `ss`, `netplan`, `nmcli`
+- Security Group → `ufw`, `firewalld`, `iptables`, `nftables`
+- IAM → `useradd`, `groupadd`, `sudo`, `chmod`, `chown`, `setfacl`
+- CloudWatch → `journalctl`, `top`, `htop`, `sar`, `vmstat`, `iostat`, `logrotate`
+- ALB / ELB → `nginx`, `haproxy`, `apache httpd`
+- Route 53 → `dig`, `nslookup`, `resolvectl`, `named`
+- RDS → `mysql`, `mariadb`, `postgresql`, `redis`
+- Lambda → `cron`, `systemd timer`, `bash`, `python`
+- ECS / EKS → `docker`, `podman`, `containerd`, `kubectl`, `kubelet`
+- CloudFormation / Terraform → `terraform`, `ansible`, `bash`
 
 ## 使い方
 
