@@ -25,6 +25,11 @@ bash: ## コンテナに入る (未作成・停止中なら自動で起動する
 	    -v "$(CURDIR)":/work \
 	    $(IMAGE) >/dev/null; \
 	fi
+	@# 起動直後はD-Busがまだなく --wait が失敗するため、接続できるまで待つ
+	@for i in $$(seq 60); do \
+	  podman exec $(CONTAINER) test -S /run/dbus/system_bus_socket && break; \
+	  sleep 0.5; \
+	done
 	@podman exec $(CONTAINER) systemctl is-system-running --wait >/dev/null || true
 	@podman exec -it --user learner --workdir /work $(CONTAINER) bash
 
